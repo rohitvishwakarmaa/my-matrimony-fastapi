@@ -1,0 +1,47 @@
+[
+  {
+    "user_id": "6954e69a977234e04e131b08",
+    "profile": {
+      "full_name": "Bulk User 1",
+      "gender": "male",
+      "religion": "Hindu",
+      "occupation": "Devotee Service"
+    }
+  },
+  {
+    "user_id": "695505c1596337aa6d33be99",
+    "profile": {
+      "full_name": "Bulk User 2",
+      "gender": "male",
+      "religion": "Hindu",
+      "occupation": "Devotee Service"
+    }
+  },
+  {
+    "user_id": "69550714596337aa6d33be9c",
+    "profile": {
+      "full_name": "Bulk User 3",
+      "gender": "male",
+      "religion": "Hindu",
+      "occupation": "Devotee Service"
+    }
+  },
+  {
+    "user_id": "695507ee596337aa6d33bea1",
+    "profile": {
+      "full_name": "Bulk User 4",
+      "gender": "male",
+      "religion": "Hindu",
+      "occupation": "Devotee Service"
+    }
+  },
+  {
+    "user_id": "695508a7596337aa6d33bea6",
+    "profile": {
+      "full_name": "Bulk User 5",
+      "gender": "male",
+      "religion": "Hindu",
+      "occupation": "Devotee Service"
+    }
+  }
+]
